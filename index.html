@@ -1,0 +1,1580 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bedan Colchões — Conforto, Sustentabilidade e Simplicidade | Timbó, Pouso Redondo e Apiúna</title>
+  <meta
+    name="description"
+    content="Bedan Colchões: compre online colchões Estofama, camas de encaixe com LED, bases e baús de fabricação própria e travesseiros com pagamento via Pix e entrega grátis em Timbó, Pouso Redondo, Apiúna e Litoral Catarinense."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css?v=9" />
+</head>
+<body>
+  <!-- Scroll Progress Bar (Gold) -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Announcement Bar (Bedan Navy + Gold — atualiza com campanhas promocionais) -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="container announcement-inner">
+      <span class="announcement-badge" id="announcementBadge">Compra Online • Pix</span>
+      <span id="announcementText">Entrega Grátis em Timbó, Pouso Redondo, Apiúna e até o Litoral Catarinense</span>
+      <span class="dot" aria-hidden="true">•</span>
+      <a href="https://wa.me/5547999088067?text=Ol%C3%A1%2C%20vim%20pelo%20site%20da%20Bedan%20Colch%C3%B5es%20e%20gostaria%20de%20atendimento!" target="_blank" rel="noopener noreferrer">
+        WhatsApp (47) 99908-8067
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="topo">
+    <div class="container nav-container">
+      <a href="#topo" class="brand" aria-label="Bedan Colchões - Início">
+        <img src="assets/logo-bedan.svg" alt="Bedan Colchões" class="brand-logo" />
+      </a>
+
+      <nav class="main-nav" aria-label="Navegação principal">
+        <a href="#essencia">Essência</a>
+        <a href="#colecao">Coleção</a>
+        <a href="#sob-medida">Sob Medida</a>
+        <a href="#encontre">Colchão Ideal</a>
+        <a href="#sustentabilidade">Sustentabilidade</a>
+        <a href="#lojas">Lojas</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="cart-trigger" id="cartTrigger" aria-label="Abrir carrinho de compras">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+            <path d="M3 6h18"/>
+            <path d="M16 10a4 4 0 0 1-8 0"/>
+          </svg>
+          <span class="cart-trigger-label">Carrinho</span>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+
+        <a
+          class="ig-header-btn"
+          href="https://www.instagram.com/bedancolchoes/"
+          target="_blank"
+          rel="noopener noreferrer"
+          title="Abrir Instagram @bedancolchoes"
+          aria-label="Abrir Instagram @bedancolchoes"
+        >
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </a>
+
+        <a
+          class="btn btn-primary btn-sm nav-wa-btn"
+          href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Gostaria%20de%20atendimento%20da%20Bedan%20Colch%C3%B5es."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          WhatsApp
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileNav">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav" hidden>
+      <a href="#essencia">Essência</a>
+      <a href="#colecao">Coleção e Compra Online</a>
+      <a href="#sob-medida">Camas Sob Medida</a>
+      <a href="#encontre">Colchão Ideal</a>
+      <a href="#sustentabilidade">Sustentabilidade</a>
+      <a href="#lojas">Nossas 3 Lojas</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="https://www.instagram.com/bedancolchoes/" target="_blank" rel="noopener noreferrer">Instagram @bedancolchoes ↗</a>
+      <a
+        class="btn btn-primary"
+        href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Bedan%20Colch%C3%B5es."
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Conversar no WhatsApp
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-dot"></span>
+            Timbó • Pouso Redondo • Apiúna
+          </div>
+          <h1>
+            O descanso que <em>abraça</em>, com a simplicidade que você merece.
+          </h1>
+          <p class="hero-lead">
+            Colchões <strong>Estofama</strong> e grandes marcas, <strong>camas de encaixe com LED</strong>, bases e baús de <strong>fabricação própria</strong> e linha completa de travesseiros. Compre direto pelo site com <strong>Pix</strong> ou fale no WhatsApp — com entrega grátis até o seu quarto.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary btn-lg" href="#colecao">
+              Comprar agora
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m12 5 7 7-7 7"/>
+              </svg>
+            </a>
+            <a
+              class="btn btn-ghost btn-lg"
+              href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Quero%20ajuda%20para%20escolher%20minha%20nova%20cama%20na%20Bedan%20Colch%C3%B5es."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Falar no WhatsApp
+            </a>
+          </div>
+
+          <div class="hero-trust">
+            <div class="trust-item">
+              <span class="trust-value">Grátis</span>
+              <span class="trust-label">Vale &amp; Litoral SC</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-value">Pix &amp; 12x</span>
+              <span class="trust-label">Compra pelo site</span>
+            </div>
+            <div class="trust-divider" aria-hidden="true"></div>
+            <div class="trust-item">
+              <span class="trust-value">3 Lojas</span>
+              <span class="trust-label">Fabricação própria</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media reveal reveal-delay">
+          <div class="hero-image-frame">
+            <img
+              src="assets/hero-bedroom.jpg"
+              alt="Quarto minimalista iluminado com colchão Bedan sobre base natural e roupas de cama em linho"
+              loading="eager"
+            />
+          </div>
+          <div class="floating-badge">
+            <div class="floating-badge-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22c4-4 8-7.5 8-12a8 8 0 1 0-16 0c0 4.5 4 8 8 12Z"/>
+                <path d="M12 10a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/>
+              </svg>
+            </div>
+            <div>
+              <strong>Entrega gratuita própria</strong>
+              <span>Timbó, Pouso Redondo, Apiúna e Litoral SC</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Brand Ribbon: Bedan Navy + Gold -->
+    <section class="brand-ribbon" aria-label="Diferenciais Bedan Colchões">
+      <div class="container ribbon-grid">
+        <div class="ribbon-item">
+          <div class="ribbon-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/>
+              <path d="M12 12l8-4.5"/>
+              <path d="M12 12v9"/>
+              <path d="M12 12L4 7.5"/>
+            </svg>
+          </div>
+          <div>
+            <strong>Fabricação Própria</strong>
+            <span>Bases box, baús e camas de encaixe sob medida</span>
+          </div>
+        </div>
+
+        <div class="ribbon-item">
+          <div class="ribbon-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5 17H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h11v12"/>
+              <path d="M14 9h4l4 4v3a1 1 0 0 1-1 1h-2"/>
+              <circle cx="7.5" cy="17.5" r="2.5"/>
+              <circle cx="17.5" cy="17.5" r="2.5"/>
+            </svg>
+          </div>
+          <div>
+            <strong>Entregas Grátis</strong>
+            <span>Vale do Itajaí e inclusive Litoral Catarinense</span>
+          </div>
+        </div>
+
+        <div class="ribbon-item">
+          <div class="ribbon-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="7" height="7" rx="1"/>
+              <rect x="14" y="3" width="7" height="7" rx="1"/>
+              <rect x="3" y="14" width="7" height="7" rx="1"/>
+              <path d="M14 14h3v3h-3z"/>
+              <path d="M18 18h3v3h-3z"/>
+            </svg>
+          </div>
+          <div>
+            <strong>Pix Direto no Site</strong>
+            <span>QR Code instantâneo, cartão em 12x ou na entrega</span>
+          </div>
+        </div>
+
+        <div class="ribbon-item">
+          <div class="ribbon-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+            </svg>
+          </div>
+          <div>
+            <strong>Escolha Consciente</strong>
+            <span>Madeira reflorestada e marcas certificadas</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pillars: Conforto, Sustentabilidade, Simplicidade -->
+    <section class="pillars section" id="essencia">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-kicker">Nossa Essência</span>
+          <h2>Três valores que guiam cada noite de sono</h2>
+          <p>
+            Acreditamos que dormir bem não precisa ser complicado nem caro. Reunimos materiais responsáveis, conforto real e atendimento próximo.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <div class="pillar-icon icon-gold" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M2 12c2-3 5-5 10-5s8 2 10 5c-2 3-5 5-10 5s-8-2-10-5Z"/>
+                <path d="M6 12c1.5-1.5 3.5-2.2 6-2.2s4.5.7 6 2.2"/>
+              </svg>
+            </div>
+            <h3>Conforto que se adapta</h3>
+            <p>
+              Colchões ortopédicos, de molas ensacadas e terapêuticos de grandes marcas como a Estofama — pensados para respeitar o alinhamento do seu corpo.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay">
+            <div class="pillar-icon icon-sage" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z"/>
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/>
+              </svg>
+            </div>
+            <h3>Sustentabilidade real</h3>
+            <p>
+              Bases, baús e camas de encaixe de fabricação própria com madeira de reflorestamento, tecidos respiráveis e durabilidade que evita descartes precoces.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal reveal-delay-2">
+            <div class="pillar-icon icon-navy" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9"/>
+                <path d="m9 12 2 2 4-4"/>
+              </svg>
+            </div>
+            <h3>Simplicidade na compra</h3>
+            <p>
+              Adicione ao carrinho, escolha o tamanho e finalize direto no site com Pix instantâneo, parcelamento ou atendimento humano no WhatsApp — sempre com entrega grátis.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Showcase (Compra direta no site + WhatsApp) -->
+    <section class="collection section section-warm" id="colecao">
+      <div class="container">
+        <div class="collection-header reveal">
+          <div>
+            <span class="section-kicker">Loja Online Bedan</span>
+            <h2>Colchões, camas de encaixe, bases e baús</h2>
+            <p class="collection-sub">
+              Escolha a medida, adicione ao carrinho e finalize sua compra direto pelo site com Pix.
+              <span class="price-note-inline" id="demoPriceNote">*Valores exemplo editáveis no Painel do Dono (rodapé).</span>
+            </p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="Filtrar produtos por categoria">
+            <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">Todos</button>
+            <button class="filter-btn" data-filter="encaixe" role="tab" aria-selected="false">Camas de Encaixe</button>
+            <button class="filter-btn" data-filter="colchoes" role="tab" aria-selected="false">Colchões</button>
+            <button class="filter-btn" data-filter="bases" role="tab" aria-selected="false">Bases &amp; Baús</button>
+            <button class="filter-btn" data-filter="travesseiros" role="tab" aria-selected="false">Travesseiros</button>
+          </div>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- CARD 1: Estofama Provença + Cama de Encaixe -->
+          <article
+            class="product-card reveal"
+            data-category="encaixe"
+            data-id="provenca"
+            data-img="assets/real/estofama-provenca-2.jpg"
+            data-name="Cama de Encaixe + Estofama Provença"
+            data-prices='{"Casal":{"price":3190,"parc":"12x de R$ 289,90","vista":"R$ 3.190,00 à vista no Pix"},"Queen":{"price":3690,"parc":"12x de R$ 339,90","vista":"R$ 3.690,00 à vista no Pix"},"King":{"price":4290,"parc":"12x de R$ 399,90","vista":"R$ 4.290,00 à vista no Pix"}}'
+          >
+            <div class="product-media">
+              <img src="assets/real/estofama-provenca-2.jpg" alt="Detalhe real do Colchão Estofama Provença sobre cama de encaixe estofada em gomos curvos" loading="lazy" />
+              <span class="product-tag tag-gold">Destaque • Foto real</span>
+              <button type="button" class="quick-view-btn" data-open-modal="provenca">Ver detalhes</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>Cama de Encaixe</span>
+                <span class="comfort-badge">Estofama Provença</span>
+              </div>
+              <h3>Cama de Encaixe + Estofama Provença</h3>
+              <p>
+                Design contemporâneo com gomos arredondados e curvas delicadas, combinada com o colchão Estofama Provença de pillow-top acolhedor.
+              </p>
+
+              <div class="comfort-meter" aria-label="Nível de conforto: Intermediário">
+                <div class="comfort-meter-labels">
+                  <span>Macio</span>
+                  <strong>Intermediário</strong>
+                  <span>Firme</span>
+                </div>
+                <div class="comfort-bar">
+                  <span class="comfort-dot" style="left: 48%;"></span>
+                </div>
+              </div>
+
+              <div class="size-selector" aria-label="Selecionar tamanho">
+                <button type="button" class="size-btn active" data-size="Casal">Casal</button>
+                <button type="button" class="size-btn" data-size="Queen">Queen</button>
+                <button type="button" class="size-btn" data-size="King">King</button>
+              </div>
+
+              <div class="price-box">
+                <span class="price-label">No Pix à vista <small>(editável)</small></span>
+                <strong class="price-main">R$ 3.190,00</strong>
+                <span class="price-sub">ou 12x de R$ 289,90 • Entrega grátis</span>
+              </div>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-add-cart">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                    <path d="M3 6h18"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                  Adicionar ao Carrinho
+                </button>
+                <a
+                  class="btn btn-icon-wa product-wa-btn"
+                  href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Cama%20de%20Encaixe%20%2B%20Estofama%20Proven%C3%A7a%20(Casal)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Tirar dúvida no WhatsApp"
+                  aria-label="Tirar dúvida sobre este produto no WhatsApp"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 2: Cama de Encaixe com LED -->
+          <article
+            class="product-card reveal reveal-delay"
+            data-category="encaixe"
+            data-id="encaixe-led"
+            data-img="assets/real/cama-encaixe-led.jpg"
+            data-name="Cama de Encaixe com LED + Estofama"
+            data-prices='{"Casal":{"price":3490,"parc":"12x de R$ 319,90","vista":"R$ 3.490,00 à vista no Pix"},"Queen":{"price":3990,"parc":"12x de R$ 369,90","vista":"R$ 3.990,00 à vista no Pix"},"King":{"price":4650,"parc":"12x de R$ 429,90","vista":"R$ 4.650,00 à vista no Pix"}}'
+          >
+            <div class="product-media">
+              <img src="assets/real/cama-encaixe-led.jpg" alt="Foto real da Cama de Encaixe com iluminação LED e Colchão Estofama" loading="lazy" />
+              <span class="product-tag">Foto real • Com LED</span>
+              <button type="button" class="quick-view-btn" data-open-modal="encaixe-led">Ver detalhes</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>Sob Medida • LED</span>
+                <span class="comfort-badge">Cor &amp; Tecido à Escolha</span>
+              </div>
+              <h3>Cama de Encaixe com LED + Estofama</h3>
+              <p>
+                Iluminação indireta em LED embutida na base estofada que traz aconchego imediato ao quarto. Produzida sob medida na cor e tecido que você escolher.
+              </p>
+
+              <ul class="product-specs">
+                <li>Iluminação quente em LED na base inferior</li>
+                <li>Personalização completa de tecido, cor e tamanho</li>
+              </ul>
+
+              <div class="size-selector" aria-label="Selecionar tamanho">
+                <button type="button" class="size-btn active" data-size="Casal">Casal</button>
+                <button type="button" class="size-btn" data-size="Queen">Queen</button>
+                <button type="button" class="size-btn" data-size="King">King</button>
+              </div>
+
+              <div class="price-box">
+                <span class="price-label">No Pix à vista <small>(editável)</small></span>
+                <strong class="price-main">R$ 3.490,00</strong>
+                <span class="price-sub">ou 12x de R$ 319,90 • Entrega grátis</span>
+              </div>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-add-cart">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                    <path d="M3 6h18"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                  Adicionar ao Carrinho
+                </button>
+                <a
+                  class="btn btn-icon-wa product-wa-btn"
+                  href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Quero%20consultar%20a%20Cama%20de%20Encaixe%20com%20LED%20%2B%20Colch%C3%A3o%20Estofama%20(Casal)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Tirar dúvida no WhatsApp"
+                  aria-label="Tirar dúvida sobre este produto no WhatsApp"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 3: Colchão Estofama Siena -->
+          <article
+            class="product-card reveal"
+            data-category="colchoes"
+            data-id="siena"
+            data-img="assets/product-colchao.jpg"
+            data-name="Colchão Estofama Siena"
+            data-prices='{"Solteiro":{"price":1490,"parc":"12x de R$ 139,90","vista":"R$ 1.490,00 à vista no Pix"},"Casal":{"price":1990,"parc":"12x de R$ 189,90","vista":"R$ 1.990,00 à vista no Pix"},"Queen":{"price":2450,"parc":"12x de R$ 229,90","vista":"R$ 2.450,00 à vista no Pix"},"King":{"price":2990,"parc":"12x de R$ 279,90","vista":"R$ 2.990,00 à vista no Pix"}}'
+          >
+            <div class="product-media">
+              <img src="assets/product-colchao.jpg" alt="Colchão Estofama Siena de molas ensacadas sobre base minimalista" loading="lazy" />
+              <span class="product-tag tag-gold">Mais procurado</span>
+              <button type="button" class="quick-view-btn" data-open-modal="siena">Ver detalhes</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>Colchão de Molas</span>
+                <span class="comfort-badge">Linha Siena</span>
+              </div>
+              <h3>Colchão Estofama Siena</h3>
+              <p>
+                Independência de movimentos para casais, euro-top acolhedor e malha respirável de toque suave para todas as estações.
+              </p>
+
+              <div class="comfort-meter" aria-label="Nível de conforto: Intermediário Equilibrado">
+                <div class="comfort-meter-labels">
+                  <span>Macio</span>
+                  <strong>Equilibrado</strong>
+                  <span>Firme</span>
+                </div>
+                <div class="comfort-bar">
+                  <span class="comfort-dot" style="left: 54%;"></span>
+                </div>
+              </div>
+
+              <div class="size-selector" aria-label="Selecionar tamanho">
+                <button type="button" class="size-btn" data-size="Solteiro">Solteiro</button>
+                <button type="button" class="size-btn active" data-size="Casal">Casal</button>
+                <button type="button" class="size-btn" data-size="Queen">Queen</button>
+                <button type="button" class="size-btn" data-size="King">King</button>
+              </div>
+
+              <div class="price-box">
+                <span class="price-label">No Pix à vista <small>(editável)</small></span>
+                <strong class="price-main">R$ 1.990,00</strong>
+                <span class="price-sub">ou 12x de R$ 189,90 • Entrega grátis</span>
+              </div>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-add-cart">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                    <path d="M3 6h18"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                  Adicionar ao Carrinho
+                </button>
+                <a
+                  class="btn btn-icon-wa product-wa-btn"
+                  href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Tenho%20interesse%20no%20Colch%C3%A3o%20Estofama%20Siena%20(Casal)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Tirar dúvida no WhatsApp"
+                  aria-label="Tirar dúvida sobre este produto no WhatsApp"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 4: Colchão Ortopédico & Terapêutico -->
+          <article
+            class="product-card reveal reveal-delay"
+            data-category="colchoes"
+            data-id="ortopedico"
+            data-img="assets/product-espuma.jpg"
+            data-name="Colchão Linha Ortopédica & Terapêutica"
+            data-prices='{"Solteiro":{"price":1290,"parc":"12x de R$ 119,90","vista":"R$ 1.290,00 à vista no Pix"},"Casal":{"price":1690,"parc":"12x de R$ 159,90","vista":"R$ 1.690,00 à vista no Pix"},"Queen":{"price":2150,"parc":"12x de R$ 199,90","vista":"R$ 2.150,00 à vista no Pix"}}'
+          >
+            <div class="product-media">
+              <img src="assets/product-espuma.jpg" alt="Colchão Ortopédico e Terapêutico de alta sustentação" loading="lazy" />
+              <span class="product-tag">Custo-benefício</span>
+              <button type="button" class="quick-view-btn" data-open-modal="ortopedico">Ver detalhes</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>Colchão Firme</span>
+                <span class="comfort-badge">Ortopédico &amp; Terapêutico</span>
+              </div>
+              <h3>Linha Ortopédica &amp; Terapêutica</h3>
+              <p>
+                Sustentação equilibrada para alinhamento da coluna, ideal para quem prefere firmeza suave com excelente durabilidade e preço justo.
+              </p>
+
+              <div class="comfort-meter" aria-label="Nível de conforto: Firme">
+                <div class="comfort-meter-labels">
+                  <span>Macio</span>
+                  <strong>Firme</strong>
+                  <span>Extra Firme</span>
+                </div>
+                <div class="comfort-bar">
+                  <span class="comfort-dot" style="left: 78%;"></span>
+                </div>
+              </div>
+
+              <div class="size-selector" aria-label="Selecionar tamanho">
+                <button type="button" class="size-btn" data-size="Solteiro">Solteiro</button>
+                <button type="button" class="size-btn active" data-size="Casal">Casal</button>
+                <button type="button" class="size-btn" data-size="Queen">Queen</button>
+              </div>
+
+              <div class="price-box">
+                <span class="price-label">No Pix à vista <small>(editável)</small></span>
+                <strong class="price-main">R$ 1.690,00</strong>
+                <span class="price-sub">ou 12x de R$ 159,90 • Entrega grátis</span>
+              </div>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-add-cart">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                    <path d="M3 6h18"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                  Adicionar ao Carrinho
+                </button>
+                <a
+                  class="btn btn-icon-wa product-wa-btn"
+                  href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Gostaria%20de%20consultar%20o%20Colch%C3%A3o%20Linha%20Ortop%C3%A9dica%20%26%20Terap%C3%AAutica%20(Casal)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Tirar dúvida no WhatsApp"
+                  aria-label="Tirar dúvida sobre este produto no WhatsApp"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 5: Cama Box Baú & Bases — Fabricação Própria -->
+          <article
+            class="product-card reveal"
+            data-category="bases"
+            data-id="bau"
+            data-img="assets/product-bau.jpg"
+            data-name="Base Box & Cama Baú Inteligente"
+            data-prices='{"Solteiro":{"price":849,"parc":"12x de R$ 79,90","vista":"R$ 849,00 à vista no Pix"},"Casal":{"price":1190,"parc":"12x de R$ 109,90","vista":"R$ 1.190,00 à vista no Pix"},"Queen":{"price":1390,"parc":"12x de R$ 129,90","vista":"R$ 1.390,00 à vista no Pix"},"King":{"price":1690,"parc":"12x de R$ 159,90","vista":"R$ 1.690,00 à vista no Pix"}}'
+          >
+            <div class="product-media">
+              <img src="assets/product-bau.jpg" alt="Cama Box Baú de fabricação própria Bedan aberta mostrando amplo espaço interno" loading="lazy" />
+              <span class="product-tag tag-sage">Fabricação Própria</span>
+              <button type="button" class="quick-view-btn" data-open-modal="bau">Ver detalhes</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>Bases Box &amp; Baús</span>
+                <span class="comfort-badge">Madeira Reflorestada</span>
+              </div>
+              <h3>Base Box &amp; Cama Baú Inteligente</h3>
+              <p>
+                Aproveite cada centímetro do quarto com abertura leve por pistões a gás, fundo reforçado em madeira reflorestada e acabamento em linho, suede ou corino.
+              </p>
+
+              <ul class="product-specs">
+                <li>Disponível em Base Box tradicional ou Baú</li>
+                <li>Versão inteiriça ou bipartida em diversas cores</li>
+              </ul>
+
+              <div class="size-selector" aria-label="Selecionar tamanho">
+                <button type="button" class="size-btn" data-size="Solteiro">Solteiro</button>
+                <button type="button" class="size-btn active" data-size="Casal">Casal</button>
+                <button type="button" class="size-btn" data-size="Queen">Queen</button>
+                <button type="button" class="size-btn" data-size="King">King</button>
+              </div>
+
+              <div class="price-box">
+                <span class="price-label">No Pix à vista <small>(editável)</small></span>
+                <strong class="price-main">R$ 1.190,00</strong>
+                <span class="price-sub">ou 12x de R$ 109,90 • Entrega grátis</span>
+              </div>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-add-cart">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                    <path d="M3 6h18"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                  Adicionar ao Carrinho
+                </button>
+                <a
+                  class="btn btn-icon-wa product-wa-btn"
+                  href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Tenho%20interesse%20na%20Base%20Box%20%26%20Cama%20Ba%C3%BA%20Inteligente%20(Casal)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Tirar dúvida no WhatsApp"
+                  aria-label="Tirar dúvida sobre este produto no WhatsApp"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 6: Travesseiro NASA Cervical Fibrasca -->
+          <article
+            class="product-card reveal reveal-delay"
+            data-category="travesseiros"
+            data-id="travesseiro"
+            data-img="assets/product-travesseiro.jpg"
+            data-name="Travesseiro NASA Cervical Fibrasca"
+            data-prices='{"1 Unidade":{"price":139.9,"parc":"3x de R$ 49,90","vista":"R$ 139,90 à vista no Pix"},"Kit 2 Un.":{"price":259.9,"parc":"4x de R$ 69,90","vista":"R$ 259,90 à vista no Pix"}}'
+          >
+            <div class="product-media">
+              <img src="assets/product-travesseiro.jpg" alt="Travesseiro NASA Cervical anatômico Fibrasca sobre cama minimalista" loading="lazy" />
+              <span class="product-tag tag-gold">Linha Fibrasca</span>
+              <button type="button" class="quick-view-btn" data-open-modal="travesseiro">Ver detalhes</button>
+            </div>
+            <div class="product-body">
+              <div class="product-meta">
+                <span>Travesseiros</span>
+                <span class="comfort-badge">Altura 11cm • Anatômico</span>
+              </div>
+              <h3>Travesseiro NASA Cervical Fibrasca</h3>
+              <p>
+                Formato anatômico e ortopédico desenvolvido para encaixe perfeito da cervical, com espuma viscoelástica NASA e toque suave em malha.
+              </p>
+
+              <ul class="product-specs">
+                <li>Linha completa de travesseiros com diversas alturas</li>
+                <li>Suporte firme para dormir de lado ou de costas</li>
+              </ul>
+
+              <div class="size-selector" aria-label="Selecionar opção">
+                <button type="button" class="size-btn active" data-size="1 Unidade">1 Unidade</button>
+                <button type="button" class="size-btn" data-size="Kit 2 Un.">Kit 2 Un.</button>
+              </div>
+
+              <div class="price-box">
+                <span class="price-label">No Pix à vista <small>(editável)</small></span>
+                <strong class="price-main">R$ 139,90</strong>
+                <span class="price-sub">ou 3x de R$ 49,90</span>
+              </div>
+
+              <div class="card-actions">
+                <button type="button" class="btn btn-primary btn-add-cart">
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+                    <path d="M3 6h18"/>
+                    <path d="M16 10a4 4 0 0 1-8 0"/>
+                  </svg>
+                  Adicionar ao Carrinho
+                </button>
+                <a
+                  class="btn btn-icon-wa product-wa-btn"
+                  href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Quero%20consultar%20o%20Travesseiro%20NASA%20Cervical%20Fibrasca%20(1%20Unidade)."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  title="Tirar dúvida no WhatsApp"
+                  aria-label="Tirar dúvida sobre este produto no WhatsApp"
+                >
+                  <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customizer Section: Camas de Encaixe Sob Medida -->
+    <section class="spotlight section" id="sob-medida">
+      <div class="container">
+        <div class="spotlight-shell reveal">
+          <div class="spotlight-gallery">
+            <div class="spotlight-main">
+              <img src="assets/real/estofama-provenca-3.jpg" alt="Detalhe real da cabeceira estofada curva da Bedan Colchões" loading="lazy" />
+            </div>
+            <div class="spotlight-side">
+              <img src="assets/real/estofama-provenca-2.jpg" alt="Detalhe real do bordado Estofama Provença e gomos estofados" loading="lazy" />
+              <img src="assets/real/cama-encaixe-led.jpg" alt="Detalhe real da iluminação LED inferior na cama de encaixe" loading="lazy" />
+            </div>
+          </div>
+
+          <div class="spotlight-content">
+            <span class="section-kicker">Personalize do Seu Jeito</span>
+            <h2>Camas de encaixe sob medida com LED</h2>
+            <p>
+              Nossas camas de encaixe unem <strong>design contemporâneo, curvas delicadas e acabamento impecável</strong>. Você escolhe a cor, o tecido, o tamanho e o colchão ideal — com opção de iluminação em LED na base.
+            </p>
+
+            <div class="customizer-preview">
+              <div class="customizer-row">
+                <span>Tom do tecido:</span>
+                <div class="swatch-group" id="fabricSwatches" role="radiogroup" aria-label="Escolher cor do tecido">
+                  <button type="button" class="swatch active" data-fabric="Off-White Bouclé" style="--sw: #F2ECE1;" title="Off-White Bouclé"></button>
+                  <button type="button" class="swatch" data-fabric="Linho Areia" style="--sw: #D5C4AE;" title="Linho Areia"></button>
+                  <button type="button" class="swatch" data-fabric="Cinza Nuvem" style="--sw: #B7BDC4;" title="Cinza Nuvem"></button>
+                  <button type="button" class="swatch" data-fabric="Marrom Café" style="--sw: #664938;" title="Marrom Café"></button>
+                  <button type="button" class="swatch" data-fabric="Azul Marinho" style="--sw: #183A63;" title="Azul Marinho"></button>
+                </div>
+              </div>
+              <div class="customizer-meta">
+                <span>Selecionado: <strong id="selectedFabricLabel">Off-White Bouclé</strong></span>
+                <label class="led-toggle">
+                  <input type="checkbox" id="ledToggle" checked />
+                  <span>Incluir iluminação em LED (+ R$ 300)</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="spotlight-actions">
+              <button type="button" id="addCustomBedBtn" class="btn btn-primary btn-lg">
+                Adicionar personalizada ao carrinho
+              </button>
+              <a
+                id="customBedCta"
+                class="btn btn-ghost btn-lg"
+                href="https://wa.me/5547999088067"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Orçar no WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Sleep Match Finder -->
+    <section class="matcher section section-warm" id="encontre">
+      <div class="container">
+        <div class="matcher-shell reveal">
+          <div class="matcher-intro">
+            <span class="section-kicker">Guia Rápido</span>
+            <h2>Encontre o colchão ideal em 30 segundos</h2>
+            <p>
+              Selecione suas preferências abaixo e veja uma sugestão inicial para conversar com a nossa equipe sem complicação.
+            </p>
+          </div>
+
+          <div class="matcher-grid">
+            <div class="matcher-controls">
+              <div class="quiz-group">
+                <label class="quiz-label">1. Como você costuma dormir?</label>
+                <div class="quiz-options" data-quiz="position">
+                  <button type="button" class="quiz-pill active" data-value="lado">De lado</button>
+                  <button type="button" class="quiz-pill" data-value="costas">De barriga para cima</button>
+                  <button type="button" class="quiz-pill" data-value="brucos">De bruços</button>
+                  <button type="button" class="quiz-pill" data-value="casal">Em casal (mexemos muito)</button>
+                </div>
+              </div>
+
+              <div class="quiz-group">
+                <label class="quiz-label">2. Qual sensação você prefere?</label>
+                <div class="quiz-options" data-quiz="feel">
+                  <button type="button" class="quiz-pill" data-value="macio">Macio e acolhedor</button>
+                  <button type="button" class="quiz-pill active" data-value="intermediario">Equilibrado</button>
+                  <button type="button" class="quiz-pill" data-value="firme">Mais firme</button>
+                </div>
+              </div>
+
+              <div class="quiz-group">
+                <label class="quiz-label">3. Qual medida você procura?</label>
+                <div class="quiz-options" data-quiz="size">
+                  <button type="button" class="quiz-pill" data-value="Solteiro">Solteiro</button>
+                  <button type="button" class="quiz-pill active" data-value="Casal">Casal</button>
+                  <button type="button" class="quiz-pill" data-value="Queen">Queen</button>
+                  <button type="button" class="quiz-pill" data-value="King">King</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="matcher-result" aria-live="polite">
+              <span class="result-badge">★ Sugestão Bedan</span>
+              <h3 id="resultTitle">Estofama Provença + Cama de Encaixe</h3>
+              <p id="resultDesc">
+                Equilíbrio perfeito para quem dorme de lado: alivia a pressão nos ombros e quadris sem perder o alinhamento natural da coluna.
+              </p>
+              <div class="result-tags" id="resultTags">
+                <span>Medida: Casal</span>
+                <span>Entrega grátis</span>
+              </div>
+              <a
+                id="resultCta"
+                class="btn btn-gold btn-full"
+                href="https://wa.me/5547999088067"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Pedir orçamento no WhatsApp
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability & Craftsmanship Split -->
+    <section class="sustainability section section-sage" id="sustentabilidade">
+      <div class="container split-grid">
+        <div class="split-media reveal">
+          <img
+            src="assets/sustainability-craft.jpg"
+            alt="Materiais naturais e sustentáveis: malha de algodão respirável, linho e madeira de reflorestamento"
+            loading="lazy"
+          />
+        </div>
+
+        <div class="split-content reveal reveal-delay">
+          <span class="section-kicker">Cuidado Consciente</span>
+          <h2>Sustentabilidade que você sente ao deitar</h2>
+          <p>
+            Um bom colchão acompanha você por anos. Por isso, unimos fabricação própria cuidadosa, tecidos leves que deixam o corpo respirar e estruturas sólidas que evitam descartes precoces.
+          </p>
+
+          <div class="feature-list">
+            <div class="feature-row">
+              <span class="feature-num">01</span>
+              <div>
+                <strong>Madeira de reflorestamento</strong>
+                <p>Bases, baús e camas de encaixe produzidos com madeira tratada de origem certificada, garantindo resistência e respeito à natureza.</p>
+              </div>
+            </div>
+
+            <div class="feature-row">
+              <span class="feature-num">02</span>
+              <div>
+                <strong>Tecidos suaves e respiráveis</strong>
+                <p>Fibras selecionadas que ajudam no conforto térmico, mantendo a cama fresca no verão e acolhedora no inverno catarinense.</p>
+              </div>
+            </div>
+
+            <div class="feature-row">
+              <span class="feature-num">03</span>
+              <div>
+                <strong>Durabilidade honesta</strong>
+                <p>Menos troca, menos desperdício e melhor investimento para a sua casa — qualidade real pelo preço justo.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials section">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-kicker">Quem dorme de Bedan</span>
+          <h2>Conforto aprovado no Vale do Itajaí</h2>
+        </div>
+
+        <div class="testimonials-grid">
+          <blockquote class="testimonial-card reveal">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>
+              “Atendimento super atencioso e sem enrolação. Explicaram certinho qual colchão servia para nós e a entrega aqui em Timbó foi gratuita e super rápida.”
+            </p>
+            <footer>
+              <strong>Mariana S.</strong>
+              <span>Timbó • SC</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal reveal-delay">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>
+              “Compramos a cama de encaixe com o colchão Estofama Provença. Acabamento impecável, ficou linda no quarto e o preço muito mais justo do que vimos por aí.”
+            </p>
+            <footer>
+              <strong>Lucas &amp; Fernanda</strong>
+              <span>Pouso Redondo • SC</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial-card reveal reveal-delay-2">
+            <div class="stars" aria-label="5 de 5 estrelas">★★★★★</div>
+            <p>
+              “Dá para sentir a diferença na primeira noite. Simplicidade na hora de escolher e um conforto maravilhoso. Recomendo muito a loja de Apiúna!”
+            </p>
+            <footer>
+              <strong>Roberto K.</strong>
+              <span>Apiúna • SC</span>
+            </footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stores & Free Delivery -->
+    <section class="stores section section-warm" id="lojas">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-kicker">Presença Local</span>
+          <h2>Venha experimentar de perto</h2>
+          <p>
+            Visite uma de nossas três unidades para sentir o conforto pessoalmente — ou compre online com <strong>entrega rápida e gratuita na região, inclusive no Litoral Catarinense</strong>.
+          </p>
+        </div>
+
+        <div class="stores-grid">
+          <article class="store-card reveal">
+            <div class="store-top">
+              <span class="store-badge">Unidade 01</span>
+              <h3>Timbó</h3>
+            </div>
+            <p class="store-desc">Showroom completo com colchões Estofama, camas de encaixe com LED, bases box e camas baú.</p>
+            <div class="store-info">
+              <span>📍 Rua Indaial, 160 — Bairro Quintino, Timbó / SC</span>
+              <span>🚚 Atende Timbó, Rio dos Cedros, Indaial, Blumenau e região</span>
+            </div>
+            <a
+              class="store-link"
+              href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Gostaria%20do%20hor%C3%A1rio%20de%20atendimento%20da%20loja%20Bedan%20Colch%C3%B5es%20em%20Timb%C3%B3."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Falar com Timbó →
+            </a>
+          </article>
+
+          <article class="store-card reveal reveal-delay">
+            <div class="store-top">
+              <span class="store-badge">Unidade 02 • Matriz</span>
+              <h3>Pouso Redondo</h3>
+            </div>
+            <p class="store-desc">Teste diferentes níveis de maciez e monte sua combinação sob medida de colchão, base ou baú.</p>
+            <div class="store-info">
+              <span>📍 Av. 1º de Maio, 1878 — Arno Siewerdt, Pouso Redondo / SC</span>
+              <span>🚚 Atende Pouso Redondo, Taió, Trombudo Central, Agronômica e região</span>
+            </div>
+            <a
+              class="store-link"
+              href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Gostaria%20do%20hor%C3%A1rio%20de%20atendimento%20da%20loja%20Bedan%20Colch%C3%B5es%20em%20Pouso%20Redondo."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Falar com Pouso Redondo →
+            </a>
+          </article>
+
+          <article class="store-card reveal reveal-delay-2">
+            <div class="store-top">
+              <span class="store-badge">Unidade 03</span>
+              <h3>Apiúna</h3>
+            </div>
+            <p class="store-desc">Atendimento próximo no Centro com linha completa de colchões, baús e travesseiros Fibrasca.</p>
+            <div class="store-info">
+              <span>📍 Rua Quintino Bocaiúva, 180 — Centro (em frente à Brandili)</span>
+              <span>🚚 Entrega grátis em Apiúna, Vale e Litoral Catarinense</span>
+            </div>
+            <a
+              class="store-link"
+              href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Gostaria%20do%20hor%C3%A1rio%20de%20atendimento%20da%20loja%20Bedan%20Colch%C3%B5es%20em%20Api%C3%BAna."
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Falar com Apiúna →
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Accordion -->
+    <section class="faq section" id="duvidas">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="section-kicker">Tire suas dúvidas</span>
+          <h2>Perguntas frequentes</h2>
+          <p>Tudo de forma clara e transparente antes da sua compra ou visita.</p>
+        </div>
+
+        <div class="faq-list reveal">
+          <details class="faq-item" open>
+            <summary>
+              <span>Como funciona a compra pelo site com pagamento via Pix?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <p>
+              Você escolhe o modelo e tamanho, adiciona ao carrinho, preenche seu endereço para entrega gratuita e o site gera na hora o QR Code e o código Pix Copia e Cola com o valor exato do pedido. Depois basta enviar o comprovante com 1 clique no WhatsApp para agendarmos sua entrega!
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>A entrega realmente é grátis na região e no Litoral?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <p>
+              Sim! Contamos com equipe e frota própria para realizar entregas rápidas e gratuitas em Timbó, Pouso Redondo, Apiúna, cidades vizinhas (Indaial, Blumenau, Rio dos Cedros, Taió, Trombudo Central e Agronômica) e inclusive no Litoral Catarinense.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Posso personalizar a cor, o tecido e colocar LED na cama de encaixe?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <p>
+              Sim! Como trabalhamos com fabricação própria de bases, baús e camas de encaixe, você escolhe o tecido (bouclé, linho, suede ou corino), a cor, a medida (inclusive sob medida) e a opção de iluminação em LED.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Também aceitam cartão parcelado ou pagamento na entrega?</span>
+              <span class="faq-plus" aria-hidden="true"></span>
+            </summary>
+            <p>
+              Sim! No fechamento do pedido você pode optar por Pix à vista, Cartão de Crédito em até 12x ou Pagamento na Entrega (combinando a melhor forma com nossa equipe).
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram Profile Section (@bedancolchoes) -->
+    <section class="ig-profile-section section section-warm" id="instagram">
+      <div class="container">
+        <div class="ig-card reveal">
+          <div class="ig-card-info">
+            <div class="ig-header-row">
+              <div class="ig-avatar-ring">
+                <img src="assets/favicon.svg" alt="Perfil Bedan Colchões no Instagram" />
+              </div>
+              <div>
+                <span class="ig-handle">@bedancolchoes</span>
+                <h3>Bedan Colchões no Instagram</h3>
+                <span class="ig-stats">Timbó • Pouso Redondo • Apiúna • 1.325+ seguidores</span>
+              </div>
+            </div>
+
+            <p class="ig-bio">
+              Acompanhe lançamentos de colchões, camas de encaixe com LED, bastidores da fabricação própria, entregas gratuitas pela região e condições especiais direto no nosso perfil oficial.
+            </p>
+
+            <div class="ig-bio-tags">
+              <span>💙 Qualidade e preço que se adaptam a você</span>
+              <span>🛏️ Colchões, bases e baús</span>
+              <span>🚚 Entregas Grátis</span>
+            </div>
+
+            <div class="ig-actions">
+              <a
+                class="btn btn-primary btn-lg"
+                href="https://www.instagram.com/bedancolchoes/"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                </svg>
+                Acessar @bedancolchoes no Instagram
+              </a>
+            </div>
+          </div>
+
+          <div class="ig-mini-grid" aria-label="Prévia de fotos das camas no Instagram Bedan Colchões">
+            <a class="ig-tile" href="https://www.instagram.com/bedancolchoes/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/real/estofama-provenca-2.jpg" alt="Colchão Estofama Provença no Instagram Bedan" loading="lazy" />
+              <span>Ver no Instagram ↗</span>
+            </a>
+            <a class="ig-tile" href="https://www.instagram.com/bedancolchoes/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/real/cama-encaixe-led.jpg" alt="Cama de encaixe com LED no Instagram Bedan" loading="lazy" />
+              <span>Ver no Instagram ↗</span>
+            </a>
+            <a class="ig-tile" href="https://www.instagram.com/bedancolchoes/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/real/estofama-provenca-3.jpg" alt="Cabeceira curva estofada no Instagram Bedan" loading="lazy" />
+              <span>Ver no Instagram ↗</span>
+            </a>
+            <a class="ig-tile" href="https://www.instagram.com/bedancolchoes/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/product-bau.jpg" alt="Cama Box Baú Bedan Colchões" loading="lazy" />
+              <span>Ver no Instagram ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final CTA Banner -->
+    <section class="cta-banner">
+      <div class="container">
+        <div class="cta-box reveal">
+          <img src="assets/logo-bedan-white.svg" alt="Bedan Colchões" class="cta-logo" />
+          <span class="cta-kicker">Qualidade e preço que se adaptam a você</span>
+          <h2>A sua cama nova está aqui na Bedan!</h2>
+          <p>
+            Compre online com Pix direto no site, chame no WhatsApp ou visite uma de nossas lojas em Timbó, Pouso Redondo ou Apiúna.
+          </p>
+          <div class="cta-actions">
+            <a class="btn btn-gold btn-lg" href="#colecao">
+              Ver catálogo e comprar
+            </a>
+            <a
+              class="btn btn-outline-light btn-lg"
+              href="https://www.instagram.com/bedancolchoes/"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Seguir @bedancolchoes
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#topo" class="brand" aria-label="Bedan Colchões - Voltar ao topo">
+          <img src="assets/logo-bedan.svg" alt="Bedan Colchões" class="brand-logo brand-logo-footer" />
+        </a>
+        <p>
+          Colchões, camas de encaixe, bases, baús de fabricação própria e travesseiros. Conforto, sustentabilidade e simplicidade para suas noites.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navegação</h4>
+        <a href="#essencia">Nossa Essência</a>
+        <a href="#colecao">Loja Online</a>
+        <a href="#sob-medida">Camas Sob Medida</a>
+        <a href="#encontre">Colchão Ideal</a>
+        <a href="#sustentabilidade">Sustentabilidade</a>
+        <a href="#lojas">Lojas Físicas</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Unidades</h4>
+        <span>Timbó — Rua Indaial, 160</span>
+        <span>Pouso Redondo — Av. 1º de Maio, 1878</span>
+        <span>Apiúna — R. Quintino Bocaiúva, 180</span>
+        <span class="footer-highlight">Entregas Grátis • Vale e Litoral SC</span>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <a href="https://wa.me/5547999088067" target="_blank" rel="noopener noreferrer">WhatsApp: (47) 99908-8067</a>
+        <a href="https://www.instagram.com/bedancolchoes/" target="_blank" rel="noopener noreferrer">Instagram: @bedancolchoes</a>
+        <a href="mailto:bedancolchoes@gmail.com">E-mail: bedancolchoes@gmail.com</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Bedan Colchões. Todos os direitos reservados.</span>
+      <button type="button" class="pix-admin-trigger" id="openPixConfig">
+        ⚙ Painel do Dono (Preços, Promoções &amp; Pix)
+      </button>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Shopping Cart Drawer -->
+  <div class="drawer-backdrop" id="cartBackdrop" hidden></div>
+  <aside class="cart-drawer" id="cartDrawer" hidden aria-label="Carrinho de compras">
+    <div class="cart-header">
+      <div>
+        <h3>Seu Carrinho</h3>
+        <span class="cart-subtitle">Entrega grátis • Vale do Itajaí e Litoral SC</span>
+      </div>
+      <button type="button" class="icon-close-btn" id="closeCart" aria-label="Fechar carrinho">×</button>
+    </div>
+
+    <div class="cart-items" id="cartItems"></div>
+
+    <div class="cart-footer" id="cartFooter">
+      <div class="cart-summary-row">
+        <span>Entrega regional</span>
+        <strong class="free-shipping-tag">GRÁTIS</strong>
+      </div>
+      <div class="cart-summary-row cart-total-row">
+        <span>Total no Pix</span>
+        <strong id="cartTotal">R$ 0,00</strong>
+      </div>
+      <button type="button" class="btn btn-primary btn-lg btn-full" id="proceedCheckoutBtn">
+        Finalizar Compra com Pix →
+      </button>
+      <button type="button" class="btn-link-muted" id="clearCartBtn">Limpar carrinho</button>
+    </div>
+  </aside>
+
+  <!-- 2-Step Checkout Modal (Entrega + Pagamento Pix QR Code) -->
+  <div class="modal-backdrop" id="checkoutModal" hidden role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card checkout-card">
+      <button type="button" class="modal-close" id="checkoutClose" aria-label="Fechar checkout">×</button>
+
+      <!-- Step indicator -->
+      <div class="checkout-steps">
+        <span class="step-pill active" id="stepPill1">1. Entrega &amp; Pagamento</span>
+        <span class="step-arrow">→</span>
+        <span class="step-pill" id="stepPill2">2. Pagamento Pix &amp; Pedido</span>
+      </div>
+
+      <!-- STEP 1: Customer Delivery Form -->
+      <form id="checkoutForm" class="checkout-step">
+        <h3 id="checkoutTitle">Finalizar Pedido na Bedan</h3>
+        <p class="checkout-lead">Preencha seus dados para entrega gratuita e escolha como prefere pagar.</p>
+
+        <div class="checkout-order-mini" id="checkoutOrderMini"></div>
+
+        <div class="form-grid">
+          <div class="form-field">
+            <label for="custName">Seu nome completo *</label>
+            <input id="custName" name="name" type="text" required placeholder="Ex: João da Silva" />
+          </div>
+          <div class="form-field">
+            <label for="custPhone">Seu WhatsApp *</label>
+            <input id="custPhone" name="phone" type="tel" required placeholder="(47) 99999-9999" />
+          </div>
+          <div class="form-field">
+            <label for="custCity">Cidade de entrega *</label>
+            <select id="custCity" name="city" required>
+              <option value="Timbó - SC">Timbó - SC (Entrega Grátis)</option>
+              <option value="Pouso Redondo - SC">Pouso Redondo - SC (Entrega Grátis)</option>
+              <option value="Apiúna - SC">Apiúna - SC (Entrega Grátis)</option>
+              <option value="Indaial - SC">Indaial - SC (Entrega Grátis)</option>
+              <option value="Blumenau - SC">Blumenau - SC (Entrega Grátis)</option>
+              <option value="Rio dos Cedros - SC">Rio dos Cedros - SC (Entrega Grátis)</option>
+              <option value="Taió / Região - SC">Taió / Trombudo / Agronômica (Entrega Grátis)</option>
+              <option value="Litoral Catarinense - SC">Litoral Catarinense (Entrega Grátis)</option>
+              <option value="Outra cidade">Outra cidade (consultar)</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="custAddress">Rua, número e bairro *</label>
+            <input id="custAddress" name="address" type="text" required placeholder="Ex: Rua Indaial, 250 — Centro" />
+          </div>
+          <div class="form-field form-field-full">
+            <label for="custNotes">Observações (opcional)</label>
+            <input id="custNotes" name="notes" type="text" placeholder="Ex: cor desejada do tecido, ponto de referência ou melhor horário" />
+          </div>
+        </div>
+
+        <div class="payment-choice">
+          <span class="quiz-label">Forma de pagamento:</span>
+          <div class="payment-options">
+            <label class="payment-option">
+              <input type="radio" name="paymentMethod" value="pix" checked />
+              <div>
+                <strong>Pix Instantâneo</strong>
+                <span>QR Code + Copia e Cola na próxima tela</span>
+              </div>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="paymentMethod" value="cartao" />
+              <div>
+                <strong>Cartão em até 12x</strong>
+                <span>Link de pagamento ou maquininha na entrega</span>
+              </div>
+            </label>
+            <label class="payment-option">
+              <input type="radio" name="paymentMethod" value="entrega" />
+              <div>
+                <strong>Pagar na Entrega</strong>
+                <span>Acerte ao receber sua cama em casa</span>
+              </div>
+            </label>
+          </div>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg btn-full" id="generateOrderBtn">
+          Gerar Pedido e Código Pix →
+        </button>
+      </form>
+
+      <!-- STEP 2: Pix QR Code & Order Confirmation -->
+      <div id="checkoutStep2" class="checkout-step" hidden>
+        <div class="order-success-head">
+          <span class="order-code-badge" id="orderCodeBadge">Pedido #BDN-0000</span>
+          <h3 id="step2Title">Pague com Pix para confirmar seu pedido</h3>
+          <p id="step2Lead">Escaneie o QR Code no aplicativo do seu banco ou use o código Pix Copia e Cola abaixo.</p>
+        </div>
+
+        <div class="demo-pix-banner" id="demoPixBanner" hidden>
+          <strong>Modo Demonstração:</strong> esta é uma chave Pix de exemplo. Clique em <em>"Configurar Pix da Loja"</em> no rodapé ou edite <code>config-pix.js</code> para colocar a chave Pix oficial do dono.
+        </div>
+
+        <div class="pix-panel" id="pixPanel">
+          <div class="pix-qr-col">
+            <div class="pix-qr-box" id="pixQrBox" aria-label="QR Code Pix"></div>
+            <span class="pix-amount-label">Valor exato do pedido</span>
+            <strong class="pix-amount-value" id="pixAmountValue">R$ 0,00</strong>
+          </div>
+
+          <div class="pix-info-col">
+            <div class="pix-meta-row">
+              <span>Recebedor</span>
+              <strong id="pixReceiverName">BEDAN COLCHOES</strong>
+            </div>
+            <div class="pix-meta-row">
+              <span id="pixKeyTypeLabel">Chave Pix</span>
+              <div class="pix-key-inline">
+                <strong id="pixKeyDisplay">+5547999088067</strong>
+                <button type="button" class="btn-mini-copy" id="copyPixKeyBtn">Copiar chave</button>
+              </div>
+            </div>
+
+            <div class="pix-copy-block">
+              <label for="pixPayloadText">Código Pix Copia e Cola (padrão Banco Central)</label>
+              <textarea id="pixPayloadText" readonly rows="3"></textarea>
+              <button type="button" class="btn btn-gold btn-full" id="copyPixCodeBtn">
+                Copiar código Pix Copia e Cola
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="non-pix-panel" id="nonPixPanel" hidden>
+          <p id="nonPixMessage"></p>
+        </div>
+
+        <div class="step2-actions">
+          <a id="sendOrderWaBtn" class="btn btn-primary btn-lg btn-full" href="#" target="_blank" rel="noopener noreferrer">
+            Confirmar pedido e enviar comprovante no WhatsApp →
+          </a>
+          <button type="button" class="btn-link-muted" id="backToStep1Btn">← Voltar e alterar dados</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Owner Admin Panel Modal (Preços, Promoções & Pix) -->
+  <div class="modal-backdrop" id="pixConfigModal" hidden role="dialog" aria-modal="true" aria-labelledby="pixConfigTitle">
+    <div class="modal-card owner-panel-card">
+      <button type="button" class="modal-close" id="pixConfigClose" aria-label="Fechar painel do dono">×</button>
+      <span class="modal-kicker">Área do Proprietário • Bedan Colchões</span>
+      <h3 id="pixConfigTitle">Painel do Dono — Preços, Promoções &amp; Pix</h3>
+      <p class="checkout-lead">
+        Ajuste preços, crie promoções por produto ou em toda a loja e configure a chave Pix oficial em segundos.
+      </p>
+
+      <div class="owner-tabs" role="tablist">
+        <button type="button" class="owner-tab active" data-owner-tab="promos" role="tab" aria-selected="true">
+          🏷️ Preços &amp; Promoções
+        </button>
+        <button type="button" class="owner-tab" data-owner-tab="pix" role="tab" aria-selected="false">
+          💳 Chave Pix &amp; WhatsApp
+        </button>
+      </div>
+
+      <!-- TAB 1: PREÇOS & PROMOÇÕES -->
+      <form id="promoConfigForm" class="owner-tab-panel" data-panel="promos">
+        <div class="promo-campaign-box">
+          <div class="promo-campaign-top">
+            <label class="led-toggle">
+              <input type="checkbox" id="cfgCampaignActive" />
+              <span><strong>Ativar Campanha Promocional</strong> no topo do site</span>
+            </label>
+          </div>
+          <div class="form-grid" style="margin-top: 0.75rem;">
+            <div class="form-field">
+              <label for="cfgCampaignBadge">Selo da campanha</label>
+              <input id="cfgCampaignBadge" type="text" maxlength="28" placeholder="Ex: SEMANA BEDAN • PROMO" />
+            </div>
+            <div class="form-field">
+              <label for="cfgGlobalDiscount">Desconto geral na loja (%)</label>
+              <input id="cfgGlobalDiscount" type="number" min="0" max="70" step="1" value="0" />
+            </div>
+            <div class="form-field form-field-full">
+              <label for="cfgCampaignText">Mensagem da barra do topo</label>
+              <input id="cfgCampaignText" type="text" placeholder="Ex: Até 15% OFF em colchões e camas de encaixe • Entrega Grátis!" />
+            </div>
+          </div>
+        </div>
+
+        <div class="price-editor-box">
+          <div class="price-editor-head">
+            <label for="cfgProductSelect">Editar preços por produto:</label>
+            <select id="cfgProductSelect">
+              <option value="provenca">Cama de Encaixe + Estofama Provença</option>
+              <option value="encaixe-led">Cama de Encaixe com LED + Estofama</option>
+              <option value="siena">Colchão Estofama Siena</option>
+              <option value="ortopedico">Linha Ortopédica &amp; Terapêutica</option>
+              <option value="bau">Base Box &amp; Cama Baú Inteligente</option>
+              <option value="travesseiro">Travesseiro NASA Cervical Fibrasca</option>
+            </select>
+          </div>
+          <p class="price-editor-hint">
+            Deixe <strong>Preço Promocional</strong> vazio para usar o preço normal. Se preencher um valor menor, o site exibe automaticamente o selo <em>PROMOÇÃO</em> e o preço riscado ("De / Por").
+          </p>
+          <div class="price-rows" id="priceEditorRows"></div>
+        </div>
+
+        <div class="pix-cfg-actions">
+          <button type="submit" class="btn btn-primary">Salvar e aplicar promoções agora</button>
+          <button type="button" class="btn btn-gold" id="downloadConfigBtnPromo">Baixar config-pix.js</button>
+          <button type="button" class="btn btn-ghost" id="resetPromosBtn">Restaurar padrão</button>
+        </div>
+      </form>
+
+      <!-- TAB 2: CHAVE PIX & WHATSAPP -->
+      <form id="pixConfigForm" class="owner-tab-panel form-grid" data-panel="pix" hidden>
+        <div class="form-field form-field-full">
+          <label for="cfgPixKey">Chave Pix oficial (CNPJ, Telefone +55..., E-mail ou Aleatória) *</label>
+          <input id="cfgPixKey" type="text" required placeholder="Ex: 12345678000199 ou +5547999088067 ou bedancolchoes@gmail.com" />
+        </div>
+        <div class="form-field">
+          <label for="cfgPixType">Tipo da chave</label>
+          <select id="cfgPixType">
+            <option value="CNPJ">CNPJ</option>
+            <option value="Telefone">Telefone</option>
+            <option value="E-mail">E-mail</option>
+            <option value="Chave Aleatória">Chave Aleatória</option>
+            <option value="CPF">CPF</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="cfgPixDiscount">Desconto extra no Pix (%)</label>
+          <input id="cfgPixDiscount" type="number" min="0" max="30" step="1" value="0" />
+        </div>
+        <div class="form-field">
+          <label for="cfgReceiver">Nome do recebedor (até 25 letras)</label>
+          <input id="cfgReceiver" type="text" maxlength="25" required placeholder="BEDAN COLCHOES" />
+        </div>
+        <div class="form-field">
+          <label for="cfgCity">Cidade (até 15 letras)</label>
+          <input id="cfgCity" type="text" maxlength="15" required placeholder="POUSO REDONDO" />
+        </div>
+        <div class="form-field form-field-full">
+          <label for="cfgWhatsapp">WhatsApp para receber pedidos (com 55 + DDD)</label>
+          <input id="cfgWhatsapp" type="text" required placeholder="5547999088067" />
+        </div>
+        <div class="form-field form-field-full">
+          <label class="led-toggle">
+            <input type="checkbox" id="cfgDemoMode" />
+            <span>Manter aviso de "Modo Demonstração" visível</span>
+          </label>
+        </div>
+
+        <div class="form-field form-field-full pix-cfg-actions">
+          <button type="submit" class="btn btn-primary">Salvar e ativar Pix agora</button>
+          <button type="button" class="btn btn-gold" id="downloadConfigBtn">Baixar config-pix.js</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- Quick-View Product Modal -->
+  <div class="modal-backdrop" id="productModal" hidden role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Fechar detalhes">×</button>
+      <div class="modal-grid">
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+        </div>
+        <div class="modal-body">
+          <span class="modal-kicker" id="modalCategory">Categoria</span>
+          <h3 id="modalTitle">Nome do Produto</h3>
+          <p id="modalDesc"></p>
+          <ul class="product-specs" id="modalBullets"></ul>
+          <div class="price-box modal-price-box">
+            <span class="price-label">No Pix à vista <small>(editável)</small></span>
+            <strong class="price-main" id="modalPriceMain"></strong>
+            <span class="price-sub" id="modalPriceSub"></span>
+          </div>
+          <div class="card-actions">
+            <button type="button" id="modalAddCartBtn" class="btn btn-primary btn-full">
+              Adicionar ao Carrinho
+            </button>
+            <a id="modalCta" class="btn btn-icon-wa" href="#" target="_blank" rel="noopener noreferrer" title="WhatsApp">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <!-- Floating WhatsApp Button -->
+  <a
+    class="whatsapp-fab"
+    href="https://wa.me/5547999088067?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Bedan%20Colch%C3%B5es."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com a Bedan Colchões no WhatsApp"
+  >
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <script src="config-pix.js?v=9"></script>
+  <script src="qrcode.min.js?v=9"></script>
+  <script src="script.js?v=9"></script>
+</body>
+</html>

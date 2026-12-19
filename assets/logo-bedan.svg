@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 136" role="img" aria-label="Bedan Colchões">
+  <defs>
+    <linearGradient id="bedanGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9A844"/>
+      <stop offset="50%" stop-color="#C58E29"/>
+      <stop offset="100%" stop-color="#B07A1D"/>
+    </linearGradient>
+    <linearGradient id="bedanNavy" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D3E73"/>
+      <stop offset="100%" stop-color="#07284E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Cabeceira dourada arredondada -->
+  <path
+    d="M 80 44 L 80 22 C 80 14.5 85.5 10 93 10 L 167 10 C 174.5 10 180 14.5 180 22 L 180 42"
+    fill="none"
+    stroke="url(#bedanGold)"
+    stroke-width="4.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Dois travesseiros (azul marinho) -->
+  <path
+    d="M 89 42.5 C 89 31.5 94 27 108 27 C 121 27 126.5 31 127.5 39.5 C 115 40 101 41.2 89 42.5 Z"
+    fill="url(#bedanNavy)"
+  />
+  <path
+    d="M 132.5 39.5 C 133.5 31 139 27 152 27 C 166 27 171 31.5 171 40.5 C 159 39.2 145 39.1 132.5 39.5 Z"
+    fill="url(#bedanNavy)"
+  />
+
+  <!-- Onda dourada do colchão -->
+  <path
+    d="M 62 50.5 C 90 42.5 128 40.5 162 43.2 C 176 44.3 189 46.5 198 48.2 C 186 48.2 172 47.4 157 46.8 C 124 45.4 91 47.6 64 53.2 C 61.5 53.7 60.2 51 62 50.5 Z"
+    fill="url(#bedanGold)"
+  />
+
+  <!-- Wordmark BEDAN (tipografia vetorial limpa + swoosh dourado no A) -->
+  <g fill="url(#bedanNavy)">
+    <!-- B -->
+    <path d="M 24 63 L 41.5 63 C 49.5 63 54.2 66.8 54.2 72.8 C 54.2 77.2 51.4 80.2 47.2 81.4 C 52.6 82.6 56.2 86.2 56.2 91.6 C 56.2 98.5 50.8 103 42 103 L 24 103 Z M 29.8 67.8 L 29.8 79.8 L 40.5 79.8 C 45.6 79.8 48.4 77.4 48.4 73.7 C 48.4 70 45.7 67.8 40.6 67.8 Z M 29.8 84.4 L 29.8 98.2 L 41.6 98.2 C 47.2 98.2 50.3 95.6 50.3 91.3 C 50.3 87 47.1 84.4 41.3 84.4 Z"/>
+
+    <!-- E -->
+    <path d="M 67 63 L 94.5 63 L 94.5 68 L 72.8 68 L 72.8 80.3 L 91.2 80.3 L 91.2 85.2 L 72.8 85.2 L 72.8 98 L 95.5 98 L 95.5 103 L 67 103 Z"/>
+
+    <!-- D -->
+    <path d="M 106 63 L 122.2 63 C 134.8 63 142.8 71 142.8 83 C 142.8 95 134.8 103 122.2 103 L 106 103 Z M 111.8 68 L 111.8 98 L 121.8 98 C 131.2 98 136.8 92 136.8 83 C 136.8 74 131.2 68 121.8 68 Z"/>
+
+    <!-- A (sem barra reta, preparado para o swoosh dourado) -->
+    <path d="M 166.2 62.6 L 171.8 62.6 L 189.2 103 L 183 103 L 169 69.8 L 155 103 L 148.8 103 Z"/>
+
+    <!-- N -->
+    <path d="M 197.5 63 L 203.2 63 L 228.5 93.8 L 228.5 63 L 234 63 L 234 103 L 228.6 103 L 203 71.8 L 203 103 L 197.5 103 Z"/>
+  </g>
+
+  <!-- Swoosh dourado característico na letra A -->
+  <path
+    d="M 150.5 93.5 C 161 88.2 173.5 85 186.8 83.2 C 188.6 83 189.1 85.3 187.4 85.9 C 174.5 89.2 162.8 92.2 152.2 96.4 C 150.3 97.1 149.1 94.3 150.5 93.5 Z"
+    fill="url(#bedanGold)"
+  />
+
+  <!-- Linhas douradas laterais + COLCHÕES -->
+  <rect x="24" y="118.2" width="40" height="2.2" rx="1.1" fill="#C58E29"/>
+  <rect x="196" y="118.2" width="40" height="2.2" rx="1.1" fill="#C58E29"/>
+  <text
+    x="130"
+    y="124"
+    text-anchor="middle"
+    fill="#B98220"
+    font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif"
+    font-size="13.5"
+    font-weight="700"
+    letter-spacing="3.6"
+  >COLCHÕES</text>
+</svg>
