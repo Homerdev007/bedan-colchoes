@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bot WhatsApp Business — Bedan Colchões (Demonstração Interativa)</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(135deg, #062244 0%, #093261 55%, #123D6D 100%);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 18px;
+      color: #111b21;
+    }
+    .layout {
+      width: min(100%, 980px);
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+    .side-panel {
+      background: rgba(255,255,255,0.97);
+      border-radius: 18px;
+      padding: 20px;
+      border: 1.5px solid rgba(228,185,91,0.55);
+      box-shadow: 0 20px 50px rgba(0,0,0,0.25);
+    }
+    .side-panel h2 {
+      margin: 0 0 6px;
+      font-size: 18px;
+      color: #062244;
+    }
+    .side-panel p {
+      margin: 0 0 14px;
+      font-size: 13px;
+      color: #4D5E70;
+      line-height: 1.5;
+    }
+    .badge-biz {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      background: #E9F0F8;
+      color: #093261;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .quick-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .quick-btn {
+      text-align: left;
+      border: 1px solid rgba(9,50,97,0.16);
+      background: #FAF8F3;
+      color: #093261;
+      font-size: 12.5px;
+      font-weight: 600;
+      padding: 9px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .quick-btn:hover {
+      background: #093261;
+      color: #fff;
+      border-color: #093261;
+    }
+    .panel-footer {
+      margin-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .reset-btn, .back-site-link {
+      width: 100%;
+      border: none;
+      text-align: center;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 9px;
+      border-radius: 8px;
+      cursor: pointer;
+      display: block;
+    }
+    .reset-btn {
+      background: #F9F1DF;
+      color: #8A5F12;
+    }
+    .back-site-link {
+      background: #093261;
+      color: #fff;
+    }
+    .phone {
+      background: #EFEAE2;
+      border-radius: 22px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0,0,0,0.35);
+      border: 2px solid rgba(228,185,91,0.55);
+      display: flex;
+      flex-direction: column;
+      height: 640px;
+    }
+    .wa-header {
+      background: #075E54;
+      color: #fff;
+      padding: 12px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .wa-avatar {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid #E4B95B;
+      background: #062244;
+    }
+    .wa-title strong {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 15.5px;
+    }
+    .verified {
+      display: inline-grid;
+      place-items: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 50%;
+      background: #25D366;
+      color: #fff;
+      font-size: 10px;
+      font-weight: 700;
+    }
+    .wa-title span {
+      display: block;
+      font-size: 12px;
+      color: rgba(255,255,255,0.85);
+    }
+    .wa-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      background-image: radial-gradient(rgba(9,50,97,0.05) 1px, transparent 1px);
+      background-size: 18px 18px;
+    }
+    .wa-notice {
+      align-self: center;
+      background: #FFF7D6;
+      color: #544618;
+      font-size: 11.5px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      text-align: center;
+      max-width: 90%;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.08);
+    }
+    .bubble {
+      max-width: 84%;
+      padding: 9px 12px 6px;
+      border-radius: 10px;
+      font-size: 13.5px;
+      line-height: 1.48;
+      white-space: pre-wrap;
+      word-break: break-word;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+    }
+    .bubble.bot {
+      align-self: flex-start;
+      background: #FFFFFF;
+      border-top-left-radius: 2px;
+    }
+    .bubble.user {
+      align-self: flex-end;
+      background: #D9FDD3;
+      border-top-right-radius: 2px;
+    }
+    .bubble time {
+      display: block;
+      text-align: right;
+      font-size: 10.5px;
+      color: #667781;
+      margin-top: 4px;
+    }
+    .wa-input {
+      background: #F0F2F5;
+      padding: 10px 12px;
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+    .wa-input input {
+      flex: 1;
+      border: none;
+      border-radius: 999px;
+      padding: 11px 16px;
+      font-size: 14px;
+      outline: none;
+    }
+    .wa-input button {
+      border: none;
+      background: #00A884;
+      color: #fff;
+      font-weight: 700;
+      padding: 11px 18px;
+      border-radius: 999px;
+      cursor: pointer;
+    }
+    .wa-input button:hover { background: #008F6F; }
+    @media (max-width: 820px) {
+      .layout { grid-template-columns: 1fr; }
+      .phone { height: 560px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <aside class="side-panel">
+      <span class="badge-biz">🤖 Bot Oficial • Conta Comercial</span>
+      <h2>Converse com o Bot Bedan</h2>
+      <p>Clique em qualquer pergunta abaixo ou digite livremente no chat ao lado como se fosse um cliente perguntando no WhatsApp:</p>
+      <div class="quick-list">
+        <button class="quick-btn" data-q="Oi, boa tarde!">👋 "Oi, boa tarde!"</button>
+        <button class="quick-btn" data-q="Quais modelos vocês têm?">🛏️ "Quais modelos vocês têm?"</button>
+        <button class="quick-btn" data-q="Quanto custa a cama de encaixe com LED?">✨ "Quanto custa a cama com LED?"</button>
+        <button class="quick-btn" data-q="Me fala do colchão Estofama Provença">💎 "Me fala do Estofama Provença"</button>
+        <button class="quick-btn" data-q="Vocês fazem cama baú?">📦 "Vocês fazem cama baú?"</button>
+        <button class="quick-btn" data-q="Vocês entregam em Blumenau e no Litoral?">🚚 "Entregam em Blumenau e Litoral?"</button>
+        <button class="quick-btn" data-q="Onde ficam as lojas de vocês?">📍 "Onde ficam as lojas?"</button>
+        <button class="quick-btn" data-q="Aceitam Pix e cartão parcelado?">💳 "Aceitam Pix e cartão?"</button>
+        <button class="quick-btn" data-q="Quero falar com um atendente humano">🙋 "Quero falar com atendente"</button>
+      </div>
+      <div class="panel-footer">
+        <button class="reset-btn" id="resetBtn">↻ Reiniciar conversa</button>
+        <a class="back-site-link" href="./">← Voltar para o Site Oficial Bedan</a>
+      </div>
+    </aside>
+
+    <section class="phone">
+      <header class="wa-header">
+        <img class="wa-avatar" src="assets/perfil-whatsapp-bedan.png" alt="Bedan Colchões" />
+        <div class="wa-title">
+          <strong>Bedan Colchões <span class="verified" title="Conta Comercial">✓</span></strong>
+          <span id="statusText">Conta comercial • online</span>
+        </div>
+      </header>
+      <div class="wa-messages" id="chatBox">
+        <div class="wa-notice">🔒 Esta é uma Conta Comercial da <strong>Bedan Colchões</strong> (Timbó • Pouso Redondo • Apiúna).</div>
+      </div>
+      <form class="wa-input" id="chatForm">
+        <input id="msgInput" type="text" placeholder="Digite uma pergunta como cliente..." autocomplete="off" required />
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </div>
+
+  <script>
+    const SITE_URL = 'https://homerdev007.github.io/bedan-colchoes/';
+    const INSTAGRAM_URL = 'https://www.instagram.com/bedancolchoes/';
+
+    const CATALOGO = {
+      provenca: {
+        nome: 'Cama de Encaixe + Colchão Estofama Provença',
+        resumo: 'Design contemporâneo em gomos arredondados + colchão Estofama Provença com pillow-top acolhedor (conforto intermediário).',
+        precos: { Casal: 3190, Queen: 3690, King: 4290 }
+      },
+      'encaixe-led': {
+        nome: 'Cama de Encaixe Sob Medida com LED + Estofama',
+        resumo: 'Iluminação indireta em LED embutida na base estofada. Personalizada na cor, tecido (bouclé, linho, suede ou corino) e tamanho que você escolher.',
+        precos: { Casal: 3490, Queen: 3990, King: 4650 }
+      },
+      siena: {
+        nome: 'Colchão Estofama Siena (Molas Ensacadas)',
+        resumo: 'Independência de movimentos para casais, euro-top macio e suporte equilibrado.',
+        precos: { Solteiro: 1490, Casal: 1990, Queen: 2450, King: 2990 }
+      },
+      ortopedico: {
+        nome: 'Colchão Linha Ortopédica & Terapêutica',
+        resumo: 'Sustentação mais firme para alinhamento da coluna com excelente durabilidade e custo-benefício.',
+        precos: { Solteiro: 1290, Casal: 1690, Queen: 2150 }
+      },
+      bau: {
+        nome: 'Base Box & Cama Baú Inteligente (Fabricação Própria)',
+        resumo: 'Fabricação própria em madeira de reflorestamento, pistões a gás suaves e amplo espaço interno. Disponível inteiriça ou bipartida.',
+        precos: { Solteiro: 849, Casal: 1190, Queen: 1390, King: 1690 }
+      },
+      travesseiro: {
+        nome: 'Travesseiro NASA Cervical — Fibrasca',
+        resumo: 'Altura 11cm, formato anatômico e ortopédico em espuma viscoelástica NASA. Temos linha completa com várias alturas.',
+        precos: { '1 Unidade': 139.9, 'Kit 2 Un.': 259.9 }
+      }
+    };
+
+    const CIDADES_GRATIS = [
+      'timbo', 'pouso redondo', 'apiuna', 'indaial', 'blumenau', 'rio dos cedros',
+      'taio', 'trombudo', 'agronomica', 'litoral', 'balneario', 'itajai', 'itapema',
+      'navegantes', 'penha', 'picarras', 'pomerode', 'ascurra', 'rodeio', 'rio do sul'
+    ];
+
+    let pausedForHuman = false;
+
+    function norm(s) {
+      return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+    }
+
+    function brl(v) {
+      return Number(v).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
+    }
+
+    function formatProd(pid) {
+      const p = CATALOGO[pid];
+      const lines = [`🛏️ *${p.nome}*`, p.resumo, ''];
+      for (const [tam, val] of Object.entries(p.precos)) {
+        const parc = pid === 'travesseiro' ? (tam === 'Kit 2 Un.' ? 4 : 3) : 12;
+        lines.push(`• *${tam}:* ${brl(val)} no Pix _(ou ${parc}x de ${brl(val / parc)})_`);
+      }
+      lines.push('', '🚚 *Entrega Grátis* no Vale do Itajaí e Litoral SC!', `👉 Veja fotos e compre pelo site: ${SITE_URL}`);
+      return lines.join('\n');
+    }
+
+    function botReply(rawText) {
+      const msg = norm(rawText);
+      if (msg === 'menu' || msg === '/bot' || msg === 'reativar bot') pausedForHuman = false;
+
+      if (pausedForHuman) {
+        return '_(Bot pausado: um consultor humano da Bedan assumiu este atendimento. Digite *menu* se quiser reativar o bot neste teste.)_';
+      }
+
+      if (['atendente', 'humano', 'vendedor', 'gerente', 'dono', 'comprovante', 'ja paguei'].some(k => msg.includes(k)) || msg === '5') {
+        pausedForHuman = true;
+        return 'Perfeito! 💙 Já estou transferindo seu atendimento para um consultor da equipe *Bedan Colchões*.\n\nSe puder, já nos informe sua *cidade* e o *tamanho desejado* (Solteiro, Casal, Queen ou King) para agilizarmos!';
+      }
+
+      if (msg === '1' || ['catalogo', 'quais modelos', 'o que voces vendem', 'que camas', 'modelos'].some(k => msg.includes(k))) {
+        return 'Aqui na *Bedan Colchões* trabalhamos com:\n\n' +
+          '1️⃣ *Cama de Encaixe + Estofama Provença* — a partir de R$ 3.190\n' +
+          '2️⃣ *Cama de Encaixe com LED (Sob Medida)* — a partir de R$ 3.490\n' +
+          '3️⃣ *Colchão Estofama Siena (Molas Ensacadas)* — a partir de R$ 1.490\n' +
+          '4️⃣ *Linha Ortopédica & Terapêutica* — a partir de R$ 1.290\n' +
+          '5️⃣ *Base Box & Cama Baú (Fabricação Própria)* — a partir de R$ 849\n' +
+          '6️⃣ *Travesseiro NASA Cervical Fibrasca* — a partir de R$ 139,90\n\n' +
+          `🌐 Veja fotos e compre direto no site:\n${SITE_URL}\n\nQual desses modelos você quer ver os valores por medida?`;
+      }
+
+      if (msg.includes('provenca')) return formatProd('provenca');
+      if (['led', 'encaixe', 'sob medida', 'personaliz', 'tecido', 'boucle'].some(k => msg.includes(k))) return formatProd('encaixe-led');
+      if (['siena', 'mola', 'molas'].some(k => msg.includes(k))) return formatProd('siena');
+      if (['ortopedico', 'terapeutico', 'coluna', 'dor nas costas', 'firme', 'espuma'].some(k => msg.includes(k))) return formatProd('ortopedico');
+      if (['bau', 'base box', 'base', 'bipartida'].some(k => msg.includes(k))) return formatProd('bau');
+      if (['travesseiro', 'nasa', 'cervical', 'fibrasca'].some(k => msg.includes(k))) return formatProd('travesseiro');
+
+      if (msg === '2' || ['entrega', 'frete', 'entregam', 'prazo'].concat(CIDADES_GRATIS).some(k => msg.includes(k))) {
+        return '🚚 *Nossa entrega é RÁPIDA e GRATUITA!*\n\n' +
+          'Temos equipe própria e entregamos sem custo em *Timbó, Pouso Redondo, Apiúna*, cidades vizinhas (Indaial, Blumenau, Rio dos Cedros, Taió, Trombudo Central, Agronômica) e inclusive até o *Litoral Catarinense*!\n\n' +
+          'Me diga seu bairro e qual modelo gostou que já consulto a próxima rota de entrega. 💙';
+      }
+
+      if (msg === '3' || ['endereco', 'onde fica', 'loja', 'lojas', 'visitar', 'horario', 'aberto'].some(k => msg.includes(k))) {
+        return 'Temos *3 lojas físicas* esperando por você para testar o conforto pessoalmente:\n\n' +
+          '📍 *Timbó:* Rua Indaial, 160 — Bairro Quintino\n' +
+          '📍 *Pouso Redondo (Matriz):* Av. 1º de Maio, 1878 — Arno Siewerdt\n' +
+          '📍 *Apiúna:* Rua Quintino Bocaiúva, 180 — Centro (em frente à Brandili)\n\n' +
+          '⏰ *Horário padrão:* segunda a sexta em horário comercial e sábados pela manhã.\nQual unidade fica mais pertinho de você?';
+      }
+
+      if (msg === '4' || ['pix', 'cartao', 'parcela', 'pagamento', 'preco', 'valor', 'quanto custa', 'promocao', 'desconto'].some(k => msg.includes(k))) {
+        return '💳 *Formas de Pagamento na Bedan Colchões:*\n\n' +
+          '• *Pix à vista:* aprovação imediata (pode gerar o QR Code direto no nosso site!)\n' +
+          '• *Cartão de Crédito:* em até *12x*\n' +
+          '• *Pagamento na Entrega:* combine direto com nossa equipe\n\n' +
+          `🌐 Simule os modelos e compre no site:\n${SITE_URL}\n\nVocê procura *Solteiro, Casal, Queen ou King*?`;
+      }
+
+      if (['instagram', 'insta', 'site', 'link', 'fotos'].some(k => msg.includes(k))) {
+        return `Aqui estão nossos canais oficiais 💙:\n\n🌐 *Site e Loja Online:* ${SITE_URL}\n📸 *Instagram:* ${INSTAGRAM_URL}\n\nNo site você escolhe o tamanho, personaliza cama com LED e finaliza pelo Pix!`;
+      }
+
+      if (['solteiro', 'casal', 'queen', 'king'].some(k => msg.includes(k))) {
+        const tam = msg.includes('king') ? 'King' : msg.includes('queen') ? 'Queen' : msg.includes('solteiro') ? 'Solteiro' : 'Casal';
+        return `Ótima escolha! Temos várias opções no tamanho *${tam}* (colchões, camas de encaixe com LED, bases e baús de fabricação própria).\n\nVocê prefere conforto *macio*, *equilibrado* ou *firme/ortopédico*? E busca *só o colchão* ou o *conjunto completo*?\n\n👉 Veja os valores de *${tam}* aqui: ${SITE_URL}`;
+      }
+
+      if (['oi', 'ola', 'bom dia', 'boa tarde', 'boa noite', 'tudo bem', 'opa', 'menu'].some(k => msg.includes(k))) {
+        return 'Olá! Seja muito bem-vindo(a) à *Bedan Colchões* 💙\n_Qualidade e preço que se adaptam a você._\n\n' +
+          'Como posso te ajudar hoje? Digite sua dúvida livremente ou escolha um número:\n\n' +
+          '*1* — Ver modelos de colchões, camas de encaixe e baús\n' +
+          '*2* — Entrega grátis e cidades atendidas\n' +
+          '*3* — Endereços das 3 lojas (Timbó, Pouso Redondo e Apiúna)\n' +
+          '*4* — Preços, Pix e parcelamento em até 12x\n' +
+          '*5* — Falar com um consultor humano\n\n' +
+          `🌐 Loja online: ${SITE_URL}`;
+      }
+
+      return 'Entendi! 💙 Para te passar a informação mais certinha, você está procurando:\n\n' +
+        '• *Colchão* (molas ensacadas ou ortopédico)\n' +
+        '• *Cama de Encaixe* (sob medida / com LED)\n' +
+        '• *Base Box ou Cama Baú* (fabricação própria)\n' +
+        '• *Travesseiro NASA Fibrasca*\n\n' +
+        `Você também pode ver todos os modelos e preços no nosso site: ${SITE_URL}\nOu digite *5* para falar com nossa equipe!`;
+    }
+
+    const chatBox = document.getElementById('chatBox');
+    const chatForm = document.getElementById('chatForm');
+    const msgInput = document.getElementById('msgInput');
+    const statusText = document.getElementById('statusText');
+
+    function formatWa(text) {
+      return text
+        .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+        .replace(/\*(.*?)\*/g, '<strong>$1</strong>')
+        .replace(/_(.*?)_/g, '<em>$1</em>')
+        .replace(/(https?:\/\/[^\s]+)/g, '<a href="$1" target="_blank" style="color:#027EB5;">$1</a>');
+    }
+
+    function addBubble(text, who) {
+      const div = document.createElement('div');
+      div.className = 'bubble ' + who;
+      const now = new Date().toLocaleTimeString('pt-BR', { hour: '2-digit', minute: '2-digit' });
+      div.innerHTML = formatWa(text) + '<time>' + now + '</time>';
+      chatBox.appendChild(div);
+      chatBox.scrollTop = chatBox.scrollHeight;
+    }
+
+    function sendText(text) {
+      addBubble(text, 'user');
+      statusText.textContent = 'digitando...';
+      setTimeout(() => {
+        statusText.textContent = 'Conta comercial • online';
+        addBubble(botReply(text), 'bot');
+      }, 450);
+    }
+
+    chatForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const val = msgInput.value.trim();
+      if (!val) return;
+      msgInput.value = '';
+      sendText(val);
+    });
+
+    document.querySelectorAll('.quick-btn').forEach((btn) => {
+      btn.addEventListener('click', () => sendText(btn.dataset.q));
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      pausedForHuman = false;
+      chatBox.innerHTML = '<div class="wa-notice">🔒 Esta é uma Conta Comercial da <strong>Bedan Colchões</strong> (Timbó • Pouso Redondo • Apiúna).</div>';
+      setTimeout(() => addBubble(botReply('oi'), 'bot'), 250);
+    });
+
+    // Mensagem inicial automática para demonstrar o bot na hora
+    setTimeout(() => addBubble(botReply('oi'), 'bot'), 350);
+  </script>
+</body>
+</html>
